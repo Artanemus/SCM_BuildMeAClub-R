@@ -19,7 +19,7 @@ If you are interested in following a developer's blog and track my progress then
 
 ### USING BMAC
 
-BMAC now a universal SCM database builder. It looks for specific folders located in the `BMAC_SCRIPTS` sub-folder (located in the application's install directory). Each database version is assigned a state - `RELEASE`, `PRE-RELEASE` and `DEPRECIATED`. Selected the `RELEASE` version to get started.
+BMAC is a universal SwimClubMeet database builder. It looks for SQL scripts located in the `BMAC_SCRIPTS` sub-folder (located in the application's install directory). Each database version is assigned a state - `RELEASE`, `PRE-RELEASE` and `DEPRECIATED`.
 
 BMAC will not overwrite an existing SwimClubMeet database.
 
@@ -50,7 +50,7 @@ A server side log file is also produced. This will be located in your documents 
 
 ### OTHER NOTES
 
-See the Wiki for info on the match-up of SCM application with SCM database. [WIKI: Version Info](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Version-Info). 
+See the Wiki for info on the match-up of SCM applications with SCM database. [WIKI: Version Info](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Version-Info). 
 
 You would only ever need to run this application once. After a successful build the application can be removed. 😃
 
