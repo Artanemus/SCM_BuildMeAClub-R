@@ -2,7 +2,7 @@
 
 ![Hero BuildMeAClub ICON](ASSETS/SCM_BMAC_100x100.bmp)
 
-### BuildMeAClub.exe (BMAC) is an application that creates the SwimClubMeet database in MS SQLEXPRESS and populates it with starter data
+### BuildMeAClub (BMAC) is an application that creates the SwimClubMeet database in MS SQLEXPRESS and populates it with starter data
 
 ---
 BMAC is a 64bit application written in pascal. It's part of an eco system of applications that make up the SwimClubMeet project. SCM lets amateur swimming clubs manage members and run their club night's.
